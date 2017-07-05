@@ -28,7 +28,7 @@ h1 {
 
 img {
     margin-bottom: 20px;
-	width: 100%
+	max-width:100%;
 }
 
 .avatar {
