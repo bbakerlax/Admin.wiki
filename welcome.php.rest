@@ -1,11 +1,23 @@
 
-<link rel="stylesheet" href="form.css">
 <?php
 /* welcome.php */
 //$_SESSION variables become available on this page
 session_start();
 ?>
-<div class="body content">
+
+
+<html>
+	<head>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link href="//db.onlinewebfonts.com/c/a4e256ed67403c6ad5d43937ed48a77b?family=Core+Sans+N+W01+35+Light" rel="stylesheet" type="text/css"/>
+<link rel="stylesheet" href="form.css" type="text/css">
+</head>
+<body class="hold-transition register-page">
+  <div class="container">
+        <div class="row">
+          <div class="col-sm-offset-2 col-sm-8">
+  <div class="module">
   <div class="welcome">
     <div class="alert alert-success"><?= $_SESSION['message'] ?></div>
     <img src="<?= $_SESSION['avatar'] ?>"><br />
@@ -28,3 +40,9 @@ session_start();
     </div>
   </div>
 </div>
+</div>
+</div>
+</div>
+<script src="bootstrap/js/bootstrap.min.js"></script>
+</body>
+</html>
