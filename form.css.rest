@@ -12,7 +12,7 @@ h1 {
 }
 
 #registered {
-    margin-top: 50px;
+    margin-top: 10px;
 }
 
 #registered img {
@@ -28,6 +28,7 @@ h1 {
 
 img {
     margin-bottom: 20px;
+	width: 100%
 }
 
 .avatar {
@@ -50,7 +51,7 @@ img {
 
 .userlist {
     float:left;
-    padding: 30px;
+    padding: 20px;
 }
 
 .userlist span {
@@ -58,13 +59,13 @@ img {
 }
 
 .welcome{
-  position:relative;
-  top:10%;    
+  position: relative;
+  top:5%;    
   height:65%;
-  width:900px;
+  width:100%;
   margin-left:auto;
   margin-right:auto;
-  margin-top: 50px;
+ 
 }
 
 ::-moz-selection {
@@ -90,7 +91,7 @@ body{
 .body-content{
   position: relative;
   top:20px;
-  height:700px;
+  height:auto;
   width:100%;
   margin-left:auto;
   margin-right:auto; 
