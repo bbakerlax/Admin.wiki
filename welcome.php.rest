@@ -19,8 +19,13 @@ session_start();
           <div class="col-sm-offset-2 col-sm-8">
   <div class="module">
   <div class="welcome">
+   <div class="register-logo">
+    <a href="index.html"><b>Admin</b>LTE</a>
+  </div>
     <div class="alert alert-success"><?= $_SESSION['message'] ?></div>
-    <img src="<?= $_SESSION['avatar'] ?>"><br />
+	<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12">
+    <a style="max-width:100%;height:auto;box-shadow: 0 0 7px white"><img src="<?= $_SESSION['avatar']?>"></a>
+		</div>
     Welcome <span class="user"><?= $_SESSION['username'] ?></span>
     <?php
     $mysqli = new mysqli("localhost", "root", "", "accounts");
